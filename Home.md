@@ -1,6 +1,10 @@
 Welcome to the tech-stack-onderzoek-fdnd wiki!
 
 ## Lighthouse Tests Results
+
+### SvelteKit
+<img width="653" height="628" alt="Scherm­afbeelding 2026-11-29 om 17 14 46" src="https://github.com/user-attachments/assets/d96d83b3-d814-4be2-86c5-e39e90de1059" />
+
 ### Eleventy
 <img width="652" height="440" alt="image" src="https://github.com/user-attachments/assets/95e8bdc0-cb99-4303-b057-338efb681e9b" />
 
