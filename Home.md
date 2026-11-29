@@ -12,5 +12,6 @@ Welcome to the tech-stack-onderzoek-fdnd wiki!
 <img width="652" height="440" alt="image" src="https://github.com/user-attachments/assets/bc3013f6-da13-47b1-9690-8c7a2e869cc4" />
 
 ### Gatsby
+<img width="634" height="597" alt="image" src="https://github.com/user-attachments/assets/1fd44c92-33a0-4bdb-88c6-271e3fc79e57" />
 
 
